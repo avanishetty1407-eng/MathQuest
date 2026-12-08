@@ -96,43 +96,37 @@ tr:last-child td{border-bottom:0}
  table{font-size:13px}td,th{padding:8px 6px}
 }
 @media(prefers-reduced-motion:no-preference){.card{animation:rise .38s ease both}@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}}
+
 /* GLOBAL TEXT READABILITY FIX */
+
 body {
     color: #252044 !important;
 }
 
-h1, h2, h3, p, label, b {
+h1, h2, h3, h4, p, label, b, span, small {
     color: #252044;
 }
 
-.mut {
+.mut, .mut span, small {
     color: #51476b !important;
 }
 
-.section-kicker {
-    color: #514080 !important;
-}
-
-/* Input fields and placeholders */
-input {
+/* Form fields */
+input, select, textarea {
     color: #252044 !important;
-    background: #ffffff !important;
+    background-color: #ffffff !important;
+    opacity: 1 !important;
 }
 
-input::placeholder {
+input::placeholder,
+textarea::placeholder {
     color: #77718f !important;
     opacity: 1 !important;
 }
 
-/* Login and registration buttons */
-.auth-card button:not(.pri) {
-    color: #252044 !important;
+/* Buttons */
+button {
     opacity: 1 !important;
-}
-
-/* All ordinary buttons */
-button:not(.pri) {
-    color: #252044;
 }
 
 button:disabled {
@@ -141,9 +135,22 @@ button:disabled {
 }
 
 /* Navigation */
-.nav button:not(.on) {
+.nav button {
     color: #51476b !important;
 }
+
+/* Login and registration text */
+.auth-card,
+.auth-card * {
+    opacity: 1;
+}
+
+.auth-card label,
+.auth-card p,
+.auth-card span {
+    color: #51476b !important;
+}
+
 </style>
 </head>
 <body><div class="wrap" id="app"></div>
