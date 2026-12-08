@@ -96,38 +96,53 @@ tr:last-child td{border-bottom:0}
  table{font-size:13px}td,th{padding:8px 6px}
 }
 @media(prefers-reduced-motion:no-preference){.card{animation:rise .38s ease both}@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}}
-/* Improve quiz text visibility */
-button:disabled {
-    opacity: 1 !important;
-    color: #252044;
+/* GLOBAL TEXT READABILITY FIX */
+body {
+    color: #252044 !important;
 }
 
-.opt:disabled {
-    opacity: 1 !important;
-}
-
-.opt.ok:disabled {
-    color: #126c51;
-}
-
-.opt.bad:disabled {
-    color: #a52e4c;
-}
-
-.quiz-card .q {
-    color: #252044;
-}
-
-.quiz-card .row {
+h1, h2, h3, p, label, b {
     color: #252044;
 }
 
 .mut {
-    color: #51476b;
+    color: #51476b !important;
 }
 
 .section-kicker {
-    color: #5f4b91;
+    color: #514080 !important;
+}
+
+/* Input fields and placeholders */
+input {
+    color: #252044 !important;
+    background: #ffffff !important;
+}
+
+input::placeholder {
+    color: #77718f !important;
+    opacity: 1 !important;
+}
+
+/* Login and registration buttons */
+.auth-card button:not(.pri) {
+    color: #252044 !important;
+    opacity: 1 !important;
+}
+
+/* All ordinary buttons */
+button:not(.pri) {
+    color: #252044;
+}
+
+button:disabled {
+    opacity: 1 !important;
+    color: #51476b !important;
+}
+
+/* Navigation */
+.nav button:not(.on) {
+    color: #51476b !important;
 }
 </style>
 </head>
