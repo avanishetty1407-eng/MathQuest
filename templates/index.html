@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MathQuest</title>
+ 
 <style>
 :root{--bg:#f4f6fb;--card:#fff;--ink:#1d2433;--mut:#6b7488;--line:#e1e5ee;--pri:#4f46e5;--ok:#16a34a;--bad:#dc2626;--okbg:#dcfce7;--badbg:#fee2e2;--hint:#fef3c7}
 @media(prefers-color-scheme:dark){:root{--bg:#0f1320;--card:#181d2e;--ink:#e8ebf5;--mut:#98a1b8;--line:#2a3148;--pri:#818cf8;--okbg:#12361f;--badbg:#3d1717;--hint:#3b3213}}
@@ -95,7 +96,39 @@ tr:last-child td{border-bottom:0}
  table{font-size:13px}td,th{padding:8px 6px}
 }
 @media(prefers-reduced-motion:no-preference){.card{animation:rise .38s ease both}@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}}
+/* Improve quiz text visibility */
+button:disabled {
+    opacity: 1 !important;
+    color: #252044;
+}
 
+.opt:disabled {
+    opacity: 1 !important;
+}
+
+.opt.ok:disabled {
+    color: #126c51;
+}
+
+.opt.bad:disabled {
+    color: #a52e4c;
+}
+
+.quiz-card .q {
+    color: #252044;
+}
+
+.quiz-card .row {
+    color: #252044;
+}
+
+.mut {
+    color: #51476b;
+}
+
+.section-kicker {
+    color: #5f4b91;
+}
 </style>
 </head>
 <body><div class="wrap" id="app"></div>
